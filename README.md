@@ -1,75 +1,130 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Workshop Atok – Inventory Management System
 
-Currently, two official plugins are available:
+A web-based inventory and workshop management application designed to simplify daily motorcycle workshop operations, manage spare parts, and monitor inventory movements.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+**Workshop Atok** is a motorcycle workshop management system focused on making inventory management and daily operations more organized and efficient.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application is designed with a mobile-first approach, allowing workshop owners to manage their business conveniently from smartphones, tablets, and desktop devices.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 1. Dashboard
+- Overview of total products and stock.
+- Low-stock indicators.
+- Daily revenue summary.
+- Quick access to important operations.
+- Daily stock movement summary.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 2. Product Management
+- Add new spare parts.
+- Edit product information.
+- Delete products.
+- Set selling prices.
+- Assign shelf locations.
+- Product search functionality.
+- Stock availability indicators.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 3. Stock In
+- Record incoming spare parts.
+- Automatically update product quantities.
+- Record purchase prices.
+- Track suppliers.
+- Add transaction notes.
+- View stock-in history.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 4. Authentication
+- Login page.
+- Protected application routes.
+- Local session persistence.
 
+### 5. Transaction Management (Planned)
+- Motorcycle service transactions.
+- Spare part sales.
+- Automatic transaction calculations.
+- Service fee management.
+
+### 6. Reports & History (Planned)
+- Stock movement history.
+- Best-selling products.
+- Inventory reports.
+- Sales summaries.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend library |
+| TypeScript | Static typing |
+| Vite | Development server and build tool |
+| Tailwind CSS | UI styling |
+| React Router | Client-side routing |
+| Lucide React | Icons |
+| LocalStorage | Temporary local data persistence |
+
+## Getting Started
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Navigate to the project directory:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd workshop-atok
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the application in your browser using the local URL displayed in your terminal.
+
+## Development Status
+
+🚧 **Currently in Development**
+
+The current version focuses on frontend development and user interface implementation.
+
+- Authentication currently uses mock credentials.
+- Application data is temporarily stored using LocalStorage.
+- No backend API or database integration is implemented yet.
+
+Future development will include backend integration, database persistence, transaction processing, and comprehensive reporting.
+
+## Project Goals
+
+The primary goals of Workshop Atok are:
+
+- Simplify spare part inventory management.
+- Monitor incoming and outgoing stock.
+- Identify fast-moving and slow-moving products.
+- Improve motorcycle service transaction management.
+- Provide a practical and accessible workshop management solution.
+
+---
+
+**Workshop Atok**  
+*Making Workshop Management Simpler.*
