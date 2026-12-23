@@ -147,7 +147,7 @@ export default function History({ title }: { title: string }) {
             {/* Header */}
             <div>
                 <h1 className="text-2xl font-bold text-gray-900">
-                    Riwayat Aktivitas
+                    {title}
                 </h1>
                 <p className="text-sm text-gray-500">
                     Pantau seluruh aktivitas operasional bengkel.
@@ -201,8 +201,8 @@ export default function History({ title }: { title: string }) {
                             key={item.value}
                             onClick={() => setFilter(item.value)}
                             className={`flex shrink-0 items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium transition ${filter === item.value
-                                    ? 'bg-teal-700 text-white'
-                                    : 'border border-gray-200 bg-white text-gray-600'
+                                ? 'bg-teal-700 text-white'
+                                : 'border border-gray-200 bg-white text-gray-600'
                                 }`}
                         >
                             <Icon size={16} />
