@@ -12,6 +12,11 @@ import MainLayout from './layouts/MainLayout'
 import Login from './pages/Auth/Login'
 import Dashboard from './pages/Dashboard/Dashboard'
 import StockIn from './pages/Inventory/StockIn'
+import StockCheck from './pages/Inventory/StockCheck'
+import History from './pages/Inventory/History'
+
+import Service from './pages/Transactions/Service'
+import Sales from './pages/Transactions/Sales'
 
 import Products from './pages/Inventory/Products'
 
@@ -39,12 +44,12 @@ export default function App() {
 
               <Route
                 path="/transactions/service"
-                element={<Placeholder title="Transaksi Servis" />}
+                element={<Service title="Transaksi Servis" />}
               />
 
               <Route
                 path="/transactions/sales"
-                element={<Placeholder title="Penjualan Sparepart" />}
+                element={<Sales title="Penjualan Sparepart" />}
               />
 
               <Route
@@ -52,16 +57,13 @@ export default function App() {
                 element={<Products />}
               />
 
-              <Route
-                path="/inventory/stock-check"
-                element={<Placeholder title="Cek Stok" />}
-              />
+              <Route path="/inventory/stock-check" element={<StockCheck title="Cek Stok" />} />
 
               <Route path="/inventory/stock-in" element={<StockIn title="Stock Masuk" />} />
 
               <Route
                 path="/history"
-                element={<Placeholder title="History Stok" />}
+                element={<History title="History Stok" />}
               />
 
               <Route
